@@ -1,0 +1,170 @@
+/* VB Responsive Header — Admin Styles */
+
+.vbh-admin-wrap { max-width: 1100px; padding-bottom: 3rem; }
+
+.vbh-admin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.vbh-admin-logo { display: flex; align-items: center; gap: 14px; }
+
+.vbh-admin-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: #e94560;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.vbh-admin-logo h1 { font-size: 18px; margin: 0; padding: 0; }
+.vbh-admin-logo p  { margin: 2px 0 0; color: #6b7280; font-size: 13px; }
+
+.vbh-admin-shortcode-copy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.vbh-admin-shortcode-copy code {
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 15px;
+    color: #e94560;
+    font-weight: 600;
+    user-select: all;
+    cursor: pointer;
+}
+
+/* Grid */
+.vbh-admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+/* Cards */
+.vbh-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.vbh-card-full  { grid-column: 1 / -1; }
+
+.vbh-card-info  { background: #f9fafb; }
+
+.vbh-card-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Field rows */
+.vbh-field-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f9f9f9;
+}
+
+.vbh-field-row:last-child { border-bottom: none; }
+
+.vbh-field-row label {
+    font-size: 13px;
+    color: #374151;
+    font-weight: 500;
+}
+
+.vbh-field-row input[type="text"],
+.vbh-field-row input[type="number"],
+.vbh-field-row select {
+    max-width: 280px;
+}
+
+/* Widget guide */
+.vbh-widget-guide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.vbh-widget-col h3  { font-size: 14px; margin-bottom: 6px; }
+.vbh-widget-col ul  { list-style: none; padding: 0; margin: 0.5rem 0 1rem; }
+.vbh-widget-col li  { font-size: 13px; color: #374151; padding: 3px 0; }
+.vbh-widget-col p   { font-size: 13px; color: #6b7280; }
+
+/* Actions */
+.vbh-admin-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 1.5rem;
+    padding: 1.25rem 1.5rem;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+    .vbh-admin-grid    { grid-template-columns: 1fr; }
+    .vbh-widget-guide  { grid-template-columns: 1fr; }
+    .vbh-field-row     { grid-template-columns: 1fr; }
+    .vbh-admin-header  { flex-direction: column; gap: 12px; align-items: flex-start; }
+}
+
+/* ── Breakpoint field highlight ── */
+.vbh-field-row--highlight {
+    background: #f0f7ff;
+    border: 1px solid #b3d4f5;
+    border-radius: 6px;
+    padding: 12px 14px !important;
+    margin-bottom: 8px;
+}
+
+.vbh-field-hint {
+    display: block;
+    font-size: 11.5px;
+    color: #666;
+    font-weight: 400;
+    margin-top: 3px;
+    line-height: 1.5;
+}
+
+.vbh-breakpoint-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.vbh-bp-preview {
+    font-size: 12px;
+    color: #0073aa;
+    background: #e8f4fd;
+    border: 1px solid #b3d4f5;
+    border-radius: 20px;
+    padding: 3px 10px;
+    white-space: nowrap;
+}
